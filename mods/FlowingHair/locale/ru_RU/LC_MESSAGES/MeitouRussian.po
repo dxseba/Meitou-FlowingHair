@@ -1,0 +1,224 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Toggle stress wind"
+msgstr "Переключай стрессовый ветер"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Hair and beard physics on or off."
+msgstr "Физика волос и бороды включена или выключена."
+
+msgid "Non PC Characters Have Hair Physics"
+msgstr "Персонажи без ПК имеют физику волос"
+
+msgid "Enable hair and beard physics for loaded, visible NPCs within Flowing Hair Distance. Disable to reduce CPU use."
+msgstr "Включите физику волос и бороды для загруженных, видимых NPC в пределах Расстояния волос. Отключить, чтобы уменьшить использование CPU."
+
+msgid "Flowing Hair Distance"
+msgstr "Дальность симуляции волос"
+
+msgid "Maximum camera distance in world units for player and NPC hair/beard physics. Default 500, maximum 2000. "
+msgstr "Максимальная дистанция камеры в мире для игроков и физики волос и бороды NPC. По умолчанию 500, максимум 2000. "
+
+msgid "0 disables simulation. Distant hair renders normally. Activation starts 10% inside the limit to prevent repeated switching."
+msgstr "0 отключает симуляцию. Отдаленные волосы делаются нормально. Активация начинается с 10% внутри предела, чтобы предотвратить повторное переключение."
+
+msgid "Flowing Hair Character Limit"
+msgstr "Ограничение характера цветущих волос"
+
+msgid "Maximum characters running physics at once. Nearest visible eligible characters take priority "
+msgstr "Максимум символов, работающих в физике одновременно. Ближайшие видимые подходящие персонажи имеют приоритет "
+
+msgid "regardless of player/NPC status. Scalp and beard count together as one."
+msgstr "Независимо от статуса игрока/NPC. Скальп и борода считаются вместе."
+
+msgid "Hair Gravity"
+msgstr "Гравитация для волос"
+
+msgid "Downward pull on hair and beards; 0 removes gravity. Rain adds wet weight. Wet hair gradually dries after exposure."
+msgstr "Понижение тянет за волосы и бороды; 0 снимает гравитацию. Дождь добавляет мокрый вес. Влажные волосы постепенно высыхают после воздействия."
+
+msgid "Hair Rigidity"
+msgstr "Ригидность волос"
+
+msgid "Hair and beard resistance to bending: 0 softer, 100 stiffer. 50 is the original feel. Roots remain attached."
+msgstr "Устойчивость волос и бороды к изгибу: 0 мягче, 100 жестче. 50 - оригинальное ощущение. Корни остаются прикрепленными."
+
+msgid "Inertia"
+msgstr "инерция"
+
+msgid "How much the character's own acceleration throws the hair (Inertia)."
+msgstr "Как сильно собственное ускорение персонажа бросает волосы (инерция)."
+
+msgid "Physics"
+msgstr "физика"
+
+msgid "Movement Drag"
+msgstr "Движок Движения"
+
+msgid "Airflow drag from the character's own movement (MovementDrag)."
+msgstr "Воздушный поток перетаскивается из собственного движения персонажа (MovementDrag)."
+
+msgid "Maximum Movement Acceleration"
+msgstr "Максимальное ускорение движения"
+
+msgid "Cap on the movement airflow (MaximumMovementAcceleration)."
+msgstr "Предел воздушного потока при движении (MaximumMovementAcceleration)."
+
+msgid "Maximum Acceleration"
+msgstr "Максимальное ускорение"
+
+msgid "Cap on gravity, wind and inertia together (MaximumAcceleration)."
+msgstr "Капля по силе тяжести, ветру и инерции вместе (максимальное ускорение)."
+
+msgid "Damping"
+msgstr "демпфирование"
+
+msgid "Velocity lost each step (Damping)."
+msgstr "Скорость теряется на каждом шаге (время)."
+
+msgid "Bending Stiffness"
+msgstr "Сгибающая жесткость"
+
+msgid "Resistance of the strands to folding (BendingStiffness)."
+msgstr "Сопротивление нитей к складыванию (сгибающая жесткость)."
+
+msgid "Shape Stiffness"
+msgstr "Формирование жесткости"
+
+msgid "Pull back to the authored hair shape each step (ShapeStiffness)."
+msgstr "Вернитесь к созданной форме волос на каждом шаге (ShapeStiffness)."
+
+msgid "Beard Shape Stiffness"
+msgstr "Жесткость формы бороды"
+
+msgid "The same pull for beards (BeardShapeStiffness)."
+msgstr "Та же тяга для бороды (BeardShapeStiffness)."
+
+msgid "Constraint Iterations"
+msgstr "Итерационные ограничения"
+
+msgid "Solver passes per step (ConstraintIterations)."
+msgstr "Solver Pass Per Step (Ограничения)."
+
+msgid "Face Collision"
+msgstr "Столкновение с лицом"
+
+msgid "Keep hair and beards out of the head (FaceCollision)."
+msgstr "Держите волосы и бороды подальше от головы (FaceCollision)."
+
+msgid "Wet Hair"
+msgstr "мокрые волосы"
+
+msgid "Rain soaks hair, making it heavier and less wind-blown (WetHair)."
+msgstr "Дождь впитывает волосы, делая их тяжелее и менее ветровыми (WetHair)."
+
+msgid "Khajiit Tails"
+msgstr "Хвосты Хаджиит"
+
+msgid "Tail physics for the Khajiit race mod's bodies (KhajjitTails)."
+msgstr "Физика хвоста для тел модов расы Хаджиит (KhajjitTails)."
+
+msgid "Cat Tails"
+msgstr "Кошачьи хвосты"
+
+msgid "Tail physics for The Cat Mod's cats (CatTails)."
+msgstr "Оригинальное название: The Cat Mod's Cat (CatTails)"
+
+msgid "Stress Wind Key"
+msgstr "Стресс Wind Key"
+
+msgid "The debug key (Alt+P by default, under Controls) toggles a maximum steady wind (EnableStressWindHotkey)."
+msgstr "Ключ отладки ()Alt+P По умолчанию, под контролем) переключает максимально устойчивый ветер (EnableStressWindHotkey)."
+
+msgid "Stress Wind Acceleration"
+msgstr "Ускорение напряжения ветра"
+
+msgid "The debug key's steady wind (StressWindAcceleration)."
+msgstr "Устойчивый ветер (StressWindAcceleration)."
+
+msgid "Wind"
+msgstr "Ветер"
+
+msgid "Wind blows hair and beards ([FlowingWind] Enabled)."
+msgstr "Ветер дует волосами и бородами ()[FlowingWind] Включено)."
+
+msgid "Follow Weather"
+msgstr "Следите за погодой"
+
+msgid "Use the weather's wind; off uses the procedural wind below (FollowWeather)."
+msgstr "Используйте погодный ветер; выключите использует процедурный ветер ниже (FollowWeather)."
+
+msgid "Weather Wind Multiplier"
+msgstr "Умножитель погодных ветров"
+
+msgid "Weather wind speed to hair acceleration (WeatherWindMultiplier)."
+msgstr "Скорость ветра до ускорения волос (WeatherWindMultiplier)."
+
+msgid "Weather Gust Fraction"
+msgstr "Фракция погодного гноя"
+
+msgid "How much the weather wind gusts (WeatherGustFraction)."
+msgstr "Сколько порывов ветра (WeatherGustFraction)"
+
+msgid "Maximum Weather Wind"
+msgstr "Максимальный погодный ветер"
+
+msgid "Cap on the weather wind (MaximumWeatherWind)."
+msgstr "Погодный ветер (MaximumWeatherWind)."
+
+msgid "Base Wind"
+msgstr "Базовый ветер"
+
+msgid "Procedural wind's steady part (BaseWind)."
+msgstr "Устойчивая часть процедурного ветра (BaseWind)."
+
+msgid "Gust Wind"
+msgstr "Порывистый ветер"
+
+msgid "Procedural wind's gusts (GustWind)."
+msgstr "Процессуальные порывы ветра (GustWind)."
+
+msgid "Gust Frequency"
+msgstr "Частота густа"
+
+msgid "Gusts per second (GustFrequency)."
+msgstr "Порывы в секунду (GustFrequency)."
+
+msgid "Direction Degrees"
+msgstr "Степени направления"
+
+msgid "Procedural wind direction (DirectionDegrees)."
+msgstr "Процедурное направление ветра (DirectionDegrees)."
+
+msgid "Direction Variation"
+msgstr "Вариация направления"
+
+msgid "How far the procedural wind's direction wanders (DirectionVariation)."
+msgstr "Как далеко блуждает направление процедурного ветра (DirectionVariation)."
+
+msgid "Rain And Dust"
+msgstr "Дождь и пыль"
+
+msgid "The wind also pushes rain, dust and sandstorm particles (RainAndDust)."
+msgstr "Ветер также выталкивает частицы дождя, пыли и песчаной бури (RainAndDust)."
+
+msgid "Particle Wind Scale"
+msgstr "Шкала ветра частиц"
+
+msgid "How hard the wind pushes those particles (ParticleWindScale)."
+msgstr "Как сильно ветер толкает эти частицы (ParticleWindScale)."
+
+
+msgid "building a look's hair"
+msgstr "Построение волос взгляда"
+
+msgid "a portrait's hair"
+msgstr "Волосы портрета"
+
+msgid "a held pose's hair"
+msgstr "Волосы в позе"

@@ -20,6 +20,7 @@ public sealed class FlowingHairMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         var game = typeof(WorldWeather).Assembly;
         try
